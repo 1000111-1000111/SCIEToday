@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--Project was exported from assembly: C:\Users\Administrator\Desktop\SCIEToday.dll-->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CE488858-A00D-4F98-8324-D71BDCEF8903}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AssemblyName>SCIEToday</AssemblyName>
+    <ApplicationVersion>1.0.0.0</ApplicationVersion>
+    <RootNamespace>SCIEToday</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccountPage.cs" />
+    <Compile Include="AccountPageViewModel.cs" />
+    <Compile Include="ActivityPage.cs" />
+    <Compile Include="ActivityPageViewModel.cs" />
+    <Compile Include="AlertPopupPage.cs" />
+    <Compile Include="App.cs" />
+    <Compile Include="AppViewModel.cs" />
+    <Compile Include="AssessmentPage.cs" />
+    <Compile Include="AssessmentPageViewModel.cs" />
+    <Compile Include="Assessments.cs" />
+    <Compile Include="AssessmentsDetail.cs" />
+    <Compile Include="AssessmentsMaster.cs" />
+    <Compile Include="AttendancePage.cs" />
+    <Compile Include="AttendancePageViewModel.cs" />
+    <Compile Include="BannerCustomizationPage.cs" />
+    <Compile Include="Banner.cs" />
+    <Compile Include="BannerCustomizationViewModel.cs" />
+    <Compile Include="BasePageViewModel.cs" />
+    <Compile Include="BirthdayPageSpecial.cs" />
+    <Compile Include="BulletinDetailPage.cs" />
+    <Compile Include="BulletinDetailPageViewModel.cs" />
+    <Compile Include="BulletinPage.cs" />
+    <Compile Include="BulletinPageViewModel.cs" />
+    <Compile Include="CalendarPage.cs" />
+    <Compile Include="CalendarPageViewModel.cs" />
+    <Compile Include="CelebrationPopup.cs" />
+    <Compile Include="ChristmasGiftsReceivePage.cs" />
+    <Compile Include="ChristmasGiftsReceivePageViewModel.cs" />
+    <Compile Include="Encryption.cs" />
+    <Compile Include="CMS.cs" />
+    <Compile Include="ColorUtilities.cs" />
+    <Compile Include="ConditionsPage.cs" />
+    <Compile Include="CourseInfoPage.cs" />
+    <Compile Include="CourseInfoPageViewModel.cs" />
+    <Compile Include="CustomHeaderWebView.cs" />
+    <Compile Include="DataWrite.cs" />
+    <Compile Include="Diagnostics.cs" />
+    <Compile Include="DiagnosticsPage.cs" />
+    <Compile Include="DiagnosticsPageViewModel.cs" />
+    <Compile Include="DynamicBannerDebug.cs" />
+    <Compile Include="ECAAttendanceDetailPage.cs" />
+    <Compile Include="ECAAttendanceDetailPageViewModel.cs" />
+    <Compile Include="ECAAttendancePage.cs" />
+    <Compile Include="ECAAttendancePageViewModel.cs" />
+    <Compile Include="Encryptor.cs" />
+    <Compile Include="ExamTimetablePage.cs" />
+    <Compile Include="ExamTimetableViewModel.cs" />
+    <Compile Include="Filewrite.cs" />
+    <Compile Include="GlobalCitizenshipPage.cs" />
+    <Compile Include="GlobalCitizenshipViewModel.cs" />
+    <Compile Include="HomePage.cs" />
+    <Compile Include="HomePageViewModel.cs" />
+    <Compile Include="HomeworkPage.cs" />
+    <Compile Include="HomeworkPageViewModel.cs" />
+    <Compile Include="HTMLContentViewModel.cs" />
+    <Compile Include="ThemeChange.cs" />
+    <Compile Include="HttpManager.cs" />
+    <Compile Include="IBaseUrl.cs" />
+    <Compile Include="ImageService.cs" />
+    <Compile Include="IReviewPrompt.cs" />
+    <Compile Include="KeyStore.cs" />
+    <Compile Include="LeaveEmailPage.cs" />
+    <Compile Include="LeavePage.cs" />
+    <Compile Include="LeavePageViewModel.cs" />
+    <Compile Include="LoadingPageViewModel.cs" />
+    <Compile Include="LoginPage.cs" />
+    <Compile Include="LoginPageViewModel.cs" />
+    <Compile Include="MailLeave.cs" />
+    <Compile Include="MainPage.cs" />
+    <Compile Include="MainPageDetail.cs" />
+    <Compile Include="MainProgram.cs" />
+    <Compile Include="MorePage.cs" />
+    <Compile Include="MyInfoPage.cs" />
+    <Compile Include="MyInfoViewModel.cs" />
+    <Compile Include="NoticeDetailPage.cs" />
+    <Compile Include="NoticePage.cs" />
+    <Compile Include="NoticePageViewModel.cs" />
+    <Compile Include="PreserveAttribute.cs" />
+    <Compile Include="PrivacyPage.cs" />
+    <Compile Include="ReleaseNotePage.cs" />
+    <Compile Include="ReportPage.cs" />
+    <Compile Include="ReportPageViewModel.cs" />
+    <Compile Include="ReportsPage.cs" />
+    <Compile Include="ReportsPageViewModel.cs" />
+    <Compile Include="SendChristmasGiftPage.cs" />
+    <Compile Include="SendChristmasGiftPageViewModel.cs" />
+    <Compile Include="SettingsPage.cs" />
+    <Compile Include="SettingsPageViewModel.cs" />
+    <Compile Include="SnowfallPopup.cs" />
+    <Compile Include="SpacePage.cs" />
+    <Compile Include="StringCipher.cs" />
+    <Compile Include="SubjectPage.cs" />
+    <Compile Include="ChartView.cs" />
+    <Compile Include="SubjectPageViewModel.cs" />
+    <Compile Include="SyncEventInterface.cs" />
+    <Compile Include="Synchronizer.cs" />
+    <Compile Include="SyncPage.cs" />
+    <Compile Include="SyncRemindersPage.cs" />
+    <Compile Include="SyncRemindersViewModel.cs" />
+    <Compile Include="SyncTodoistPage.cs" />
+    <Compile Include="SyncTodoistPageViewModel.cs" />
+    <Compile Include="SyncTrelloAuthorizationPage.cs" />
+    <Compile Include="SyncTrelloPage.cs" />
+    <Compile Include="SyncTrelloPageViewModel.cs" />
+    <Compile Include="ThemeManager.cs" />
+    <Compile Include="ThemesPage.cs" />
+    <Compile Include="ThemesPageViewModel.cs" />
+    <Compile Include="TimetablePage.cs" />
+    <Compile Include="TimetablePageBaseViewModel.cs" />
+    <Compile Include="TimetablePageDesktop.cs" />
+    <Compile Include="TimetablePageDesktopViewModel.cs" />
+    <Compile Include="TimetablePageViewModel.cs" />
+    <Compile Include="ImageResourceExtension.cs" />
+    <Compile Include="ImagePostfixValueConverter.cs" />
+    <Compile Include="BooleanConverter.cs" />
+    <Compile Include="StringToBoolenConverter.cs" />
+    <Compile Include="IMyOwnNetService.cs" />
+    <Compile Include="WebCmsPage.cs" />
+    <Compile Include="WebEventsPage.cs" />
+    <Compile Include="WidgetAssessment.cs" />
+    <Compile Include="WidgetBase.cs" />
+    <Compile Include="WidgetBulletin.cs" />
+    <Compile Include="WidgetChristmas.cs" />
+    <Compile Include="WidgetEvents.cs" />
+    <Compile Include="WidgetExam.cs" />
+    <Compile Include="WidgetHomework.cs" />
+    <Compile Include="WidgetNotice.cs" />
+    <Compile Include="MainPageMaster.cs" />
+    <Compile Include="Util\AsyncLazy`1.cs" />
+    <Compile Include="Util\Constants.cs" />
+    <Compile Include="Themes\CyanTheme.cs" />
+    <Compile Include="Themes\DefaultTheme.cs" />
+    <Compile Include="Themes\EmptyTheme.cs" />
+    <Compile Include="Themes\FireTheme.cs" />
+    <Compile Include="Themes\LeonTheme.cs" />
+    <Compile Include="Themes\MetalTheme.cs" />
+    <Compile Include="Themes\WaterTheme.cs" />
+    <Compile Include="Themes\WoodTheme.cs" />
+    <Compile Include="Modules\CapabilityLeave.cs" />
+    <Compile Include="Modules\ModuleActivity.cs" />
+    <Compile Include="Modules\ModuleAttendance.cs" />
+    <Compile Include="Modules\ModuleBase.cs" />
+    <Compile Include="Modules\ModuleBulletin.cs" />
+    <Compile Include="Modules\ModuleCalendar.cs" />
+    <Compile Include="Modules\ModuleCourseInfo.cs" />
+    <Compile Include="Modules\ModuleEcaAttendance.cs" />
+    <Compile Include="Modules\ModuleExamTimetable.cs" />
+    <Compile Include="Modules\ModuleHomeWork.cs" />
+    <Compile Include="Modules\ModuleLeave.cs" />
+    <Compile Include="Modules\ModuleNotice.cs" />
+    <Compile Include="Modules\ModuleReport.cs" />
+    <Compile Include="Modules\ModuleWebCMS.cs" />
+    <Compile Include="Models\AchivementStrand.cs" />
+    <Compile Include="Models\AchivementSubstand.cs" />
+    <Compile Include="Models\Activity.cs" />
+    <Compile Include="Models\AttendanceRecord.cs" />
+    <Compile Include="Models\AttendanceType.cs" />
+    <Compile Include="Models\Birthday.cs" />
+    <Compile Include="Models\Bulletin.cs" />
+    <Compile Include="Models\CalendarEvent.cs" />
+    <Compile Include="Models\ChristmasGift.cs" />
+    <Compile Include="Models\Course.cs" />
+    <Compile Include="Models\DataItem.cs" />
+    <Compile Include="Models\Day.cs" />
+    <Compile Include="Models\ECA.cs" />
+    <Compile Include="Models\ECAAttendance.cs" />
+    <Compile Include="Models\Exam.cs" />
+    <Compile Include="Models\HomeDay.cs" />
+    <Compile Include="Models\Homework.cs" />
+    <Compile Include="Models\Homeworks.cs" />
+    <Compile Include="Models\Leave.cs" />
+    <Compile Include="Models\LeaveEmail.cs" />
+    <Compile Include="Models\Notice.cs" />
+    <Compile Include="Models\Period.cs" />
+    <Compile Include="Models\Profile.cs" />
+    <Compile Include="Models\ProfileInfo.cs" />
+    <Compile Include="Models\Report.cs" />
+    <Compile Include="Models\ReportRecord.cs" />
+    <Compile Include="Models\ReportRecords.cs" />
+    <Compile Include="Models\Session.cs" />
+    <Compile Include="Models\Subject.cs" />
+    <Compile Include="Models\Test.cs" />
+    <Compile Include="Models\Timetable.cs" />
+    <Compile Include="Models\TimetableDate.cs" />
+    <Compile Include="Models\TimetableDesktopDay.cs" />
+    <Compile Include="Models\UserProfile.cs" />
+    <Compile Include="Models\WidgetInfo.cs" />
+    <Compile Include="Models\WidgetSession.cs" />
+    <Compile Include="Dev\Models\Event.cs" />
+    <Compile Include="Dev\Models\Flower.cs" />
+    <Compile Include="Dev\Models\Theme.cs" />
+    <Compile Include="Controls\CalendarHeader.cs" />
+    <Compile Include="AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Images\appIconV2.png" />
+    <EmbeddedResource Include="Images\Banner\FireClassic.png" />
+    <EmbeddedResource Include="Images\Banner\MetalClassic.png" />
+    <EmbeddedResource Include="Images\Banner\Mountains.png" />
+    <EmbeddedResource Include="Images\Banner\SCIE.png" />
+    <EmbeddedResource Include="Images\Banner\Shape1.png" />
+    <EmbeddedResource Include="Images\Banner\Shape2.png" />
+    <EmbeddedResource Include="Images\Banner\Shape3.png" />
+    <EmbeddedResource Include="Images\Banner\WaterClassic.png" />
+    <EmbeddedResource Include="Images\Banner\WoodClassic.png" />
+    <EmbeddedResource Include="Images\Christmas\gift_icon.png" />
+    <EmbeddedResource Include="Images\Christmas\gifts_1.png" />
+    <EmbeddedResource Include="Images\Christmas\gifts_2.png" />
+    <EmbeddedResource Include="Images\Christmas\hang.png" />
+    <EmbeddedResource Include="Images\Christmas\long_snow_left.png" />
+    <EmbeddedResource Include="Images\Christmas\santa_hat.png" />
+    <EmbeddedResource Include="Images\Christmas\snow_left.png" />
+    <EmbeddedResource Include="Images\Christmas\snow_right.png" />
+    <EmbeddedResource Include="Images\DEV.png" />
+    <EmbeddedResource Include="Images\DEV_MIN_DARK.png" />
+    <EmbeddedResource Include="Images\DEV_MIN_LIGHT.png" />
+    <EmbeddedResource Include="Images\Home\Activity.png" />
+    <EmbeddedResource Include="Images\Home\Activity2.png" />
+    <EmbeddedResource Include="Images\Home\Attendance.png" />
+    <EmbeddedResource Include="Images\Home\Attendance2.png" />
+    <EmbeddedResource Include="Images\Home\Bulletin.png" />
+    <EmbeddedResource Include="Images\Home\Bulletin2.png" />
+    <EmbeddedResource Include="Images\Home\Calendar.png" />
+    <EmbeddedResource Include="Images\Home\Course.png" />
+    <EmbeddedResource Include="Images\Home\Course2.png" />
+    <EmbeddedResource Include="Images\Home\ECA.png" />
+    <EmbeddedResource Include="Images\Home\ExamTimetable.png" />
+    <EmbeddedResource Include="Images\Home\ExamTimetable2.png" />
+    <EmbeddedResource Include="Images\Home\GlobalCitizenship.png" />
+    <EmbeddedResource Include="Images\Home\Leave.png" />
+    <EmbeddedResource Include="Images\Home\Leave2.png" />
+    <EmbeddedResource Include="Images\Home\Notice.png" />
+    <EmbeddedResource Include="Images\Home\Notice2.png" />
+    <EmbeddedResource Include="Images\Home\Report.png" />
+    <EmbeddedResource Include="Images\Home\Report2.png" />
+    <EmbeddedResource Include="Images\Home\WebCMS.png" />
+    <EmbeddedResource Include="Images\House\fire.png" />
+    <EmbeddedResource Include="Images\House\metal.png" />
+    <EmbeddedResource Include="Images\House\water.png" />
+    <EmbeddedResource Include="Images\House\wood.png" />
+    <EmbeddedResource Include="Images\Logo\Asana_Dark.png" />
+    <EmbeddedResource Include="Images\Logo\Asana_Light.png" />
+    <EmbeddedResource Include="Images\Logo\MS_Todo_Dark.png" />
+    <EmbeddedResource Include="Images\Logo\MS_Todo_Light.png" />
+    <EmbeddedResource Include="Images\Logo\Outlook.png" />
+    <EmbeddedResource Include="Images\Logo\Reminders_Dark.png" />
+    <EmbeddedResource Include="Images\Logo\Reminders_Light.png" />
+    <EmbeddedResource Include="Images\Logo\Todoist.png" />
+    <EmbeddedResource Include="Images\Logo\TodoistIcon.png" />
+    <EmbeddedResource Include="Images\Logo\Trello_Dark.png" />
+    <EmbeddedResource Include="Images\Logo\Trello_Light.png" />
+    <EmbeddedResource Include="Images\Logo\TrelloIcon.png" />
+    <EmbeddedResource Include="Images\todayplus.jpg" />
+    <EmbeddedResource Include="LottieLogo1.json" />
+    <EmbeddedResource Include="Resources\DynamicBanner.html" />
+    <EmbeddedResource Include="Resources\leave.html" />
+    <EmbeddedResource Include="Resources\PrivacyPolicy.txt" />
+    <EmbeddedResource Include="Resources\TermsAndConditions.txt" />
+    <EmbeddedResource Include="Resources\VantaBanner1.html" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+</Project>
